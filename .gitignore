@@ -1,0 +1,75 @@
+# ==========================================
+# Secrets & Credentials (NEVER commit these)
+# ==========================================
+.env
+.env.*
+!.env.example
+.databrickscfg
+*.pem
+*.key
+secrets.json
+
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Jupyter Notebooks
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ==========================================
+# Scrapers, Logs & Local Temp Data
+# ==========================================
+*.log
+geckodriver.log
+chromedriver*
+*.tmp
+*.bak
+# Raw/intermediate CSVs live in Databricks Volumes, not Git
+*.csv
+*.parquet
+# Uncomment the line below if you want to keep small sample CSVs in a specific folder
+# !samples/*.csv
+
+# ==========================================
+# Databricks & Local Spark Artifacts
+# ==========================================
+.databricks/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# ==========================================
+# Frontend / Website (Node, Vite, Next.js)
+# ==========================================
+node_modules/
+dist/
+build/
+.next/
+out/
+.vite/
+.vercel/
+npm-debug.log*
+yarn-error.log*
+
+# ==========================================
+# Editor & OS Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
